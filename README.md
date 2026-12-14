@@ -1,7 +1,7 @@
 # Proxmox Backup Server
 
 ## Project overview
-Collaborative 2024–2025 internship project (TAHA–GOUMAIR).
+Collaborative infrastructure migration project.
 
 Centralize virtual machine backup within the Proxmox infrastructure.
 
@@ -23,5 +23,5 @@ Backup and restore should be treated as separate validation gates. Credentials a
 ## Results and project status
 Backup execution is documented; measured restore time, recovery point and independently verified restore results are not claimed.
 
-## Source and attribution
-Internship report, sections 3.6 and 4.1. This documentation summarizes original project work. Full reports, credentials and sensitive infrastructure identifiers are intentionally excluded.
+## Documentation scope
+This portfolio summarizes project work from technical reports. Original enterprise configurations, source files and environment access are unavailable for publication. No proprietary materials or personal identifiers are included. Reconstructed diagrams are illustrative.
