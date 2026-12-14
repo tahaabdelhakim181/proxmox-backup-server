@@ -2,6 +2,8 @@
 
 **Technology stack:** Proxmox VE · PBS
 
+![Proxmox VE](https://img.shields.io/badge/Proxmox%20VE-334155?style=flat-square) ![PBS](https://img.shields.io/badge/PBS-334155?style=flat-square)
+
 ## Architecture
 
 ```mermaid
