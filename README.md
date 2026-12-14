@@ -1,27 +1,29 @@
 # Proxmox Backup Server
 
-## Project overview
-Collaborative infrastructure migration project.
+**Technology stack:** Proxmox VE · PBS
 
-Centralize virtual machine backup within the Proxmox infrastructure.
-
-## Logical architecture
+## Architecture
 
 ```mermaid
 flowchart LR
-  PVE --> PBS --> Datastore
+ A["Virtual machines"] --> B["Proxmox VE"]
+ B --> C["PBS datastore"]
 ```
 
-*Reconstructed logical diagram based on the project report; not a physical network inventory.*
-
 ## Implementation
-PBS was deployed and integrated with the virtualization environment. The report documents backup testing and centralized backup storage.
+- Deploy PBS and configure datastore storage.
+- Register PBS as storage in Proxmox VE using authorized credentials.
+- Configure weekly backup jobs and execute backup tests.
 
-## Troubleshooting and limitations
-Backup and restore should be treated as separate validation gates. Credentials and datastore identifiers are omitted.
+## Results
+- Backup execution documented; restore time and recovery objectives not measured.
 
-## Results and project status
-Backup execution is documented; measured restore time, recovery point and independently verified restore results are not claimed.
+## Documentation
+- [docs/implementation.md](docs/implementation.md)
+- [docs/validation.md](docs/validation.md)
+- [docs/troubleshooting.md](docs/troubleshooting.md)
+- [docs/security.md](docs/security.md)
+- [examples/README.md](examples/README.md)
+- [architecture/README.md](architecture/README.md)
 
-## Documentation scope
-This portfolio summarizes project work from technical reports. Original enterprise configurations, source files and environment access are unavailable for publication. No proprietary materials or personal identifiers are included. Reconstructed diagrams are illustrative.
+Original enterprise files are not distributed. Examples are illustrative.
